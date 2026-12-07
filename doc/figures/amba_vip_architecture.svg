@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="676" viewBox="0 0 1240 676" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="8" y="8" width="1224" height="458" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1"/>
+<rect x="226" y="40" width="996" height="418" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="245" y="239" width="294" height="142" fill="#FFFFFF" stroke="#888888" stroke-width="1"/>
+<rect x="238" y="232" width="294" height="142" fill="#FFFFFF" stroke="#888888" stroke-width="1"/>
+<rect x="581" y="239" width="294" height="142" fill="#FFFFFF" stroke="#888888" stroke-width="1"/>
+<rect x="574" y="232" width="294" height="142" fill="#FFFFFF" stroke="#888888" stroke-width="1"/>
+<rect x="917" y="239" width="294" height="142" fill="#FFFFFF" stroke="#888888" stroke-width="1"/>
+<rect x="910" y="232" width="294" height="142" fill="#FFFFFF" stroke="#888888" stroke-width="1"/>
+<rect x="8" y="506" width="1224" height="162" fill="#FFFFFF" stroke="#888888" stroke-width="1"/>
+<rect x="316" y="566" width="150" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="310" y="560" width="150" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="385" y="585.32" text-anchor="middle" font-size="15.2" fill="#000000">cổng master</text>
+<rect x="652" y="566" width="150" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="646" y="560" width="150" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="721" y="585.32" text-anchor="middle" font-size="15.2" fill="#000000">[bus trung gian]</text>
+<rect x="988" y="566" width="150" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="982" y="560" width="150" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="1057" y="585.32" text-anchor="middle" font-size="15.2" fill="#000000">cổng slave</text>
+<line x1="460" y1="580" x2="488" y2="580" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="618" y1="580" x2="646" y2="580" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="796" y1="580" x2="824" y2="580" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="954" y1="580" x2="982" y2="580" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="1057" y1="606" x2="1057" y2="622" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<polyline points="115,176 115,135.6" fill="none" stroke="#555555" stroke-width="7.2" stroke-linejoin="miter"/>
+<polyline points="115,176 115,135.6" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="miter"/>
+<polygon points="115,126 122.8,136.8 107.2,136.8" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="115,304 115,261.6" fill="none" stroke="#555555" stroke-width="7.2" stroke-linejoin="miter"/>
+<polyline points="115,304 115,261.6" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="miter"/>
+<polygon points="115,252 122.8,262.8 107.2,262.8" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="210,99 228.4,99" fill="none" stroke="#555555" stroke-width="7.2" stroke-linejoin="miter"/>
+<polyline points="210,99 228.4,99" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="miter"/>
+<polygon points="238,99 227.2,106.8 227.2,91.2" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="960,99 895.6,99" fill="none" stroke="#555555" stroke-width="1.3" stroke-dasharray="5,3"/>
+<polygon points="886,99 896.8,91.2 896.8,106.8" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="532,172 626,172 626,135.6" fill="none" stroke="#555555" stroke-width="7.2" stroke-linejoin="miter"/>
+<polyline points="532,172 626,172 626,135.6" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="miter"/>
+<polygon points="626,126 633.8,136.8 618.2,136.8" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="910,172 816,172 816,135.6" fill="none" stroke="#555555" stroke-width="7.2" stroke-linejoin="miter"/>
+<polyline points="910,172 816,172 816,135.6" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="miter"/>
+<polygon points="816,126 823.8,136.8 808.2,136.8" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="258,126 258,222.4" fill="none" stroke="#555555" stroke-width="7.2" stroke-linejoin="miter"/>
+<polyline points="258,126 258,222.4" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="miter"/>
+<polygon points="258,232 250.2,221.2 265.8,221.2" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="407,232 407,205.6" fill="none" stroke="#555555" stroke-width="7.2" stroke-linejoin="miter"/>
+<polyline points="407,232 407,205.6" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="miter"/>
+<polygon points="407,196 414.8,206.8 399.2,206.8" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="1035,232 1035,205.6" fill="none" stroke="#555555" stroke-width="7.2" stroke-linejoin="miter"/>
+<polyline points="1035,232 1035,205.6" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="miter"/>
+<polygon points="1035,196 1042.8,206.8 1027.2,206.8" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="385,381 385,394.4" fill="none" stroke="#555555" stroke-width="7.2" stroke-linejoin="miter"/>
+<polyline points="385,381 385,394.4" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="miter"/>
+<polygon points="385,404 377.2,393.2 392.8,393.2" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="721,381 721,394.4" fill="none" stroke="#555555" stroke-width="7.2" stroke-linejoin="miter"/>
+<polyline points="721,381 721,394.4" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="miter"/>
+<polygon points="721,404 713.2,393.2 728.8,393.2" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="1057,381 1057,394.4" fill="none" stroke="#555555" stroke-width="7.2" stroke-linejoin="miter"/>
+<polyline points="1057,381 1057,394.4" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="miter"/>
+<polygon points="1057,404 1049.2,393.2 1064.8,393.2" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="385,475.6 385,550.4" fill="none" stroke="#555555" stroke-width="1.3" stroke-dasharray="5,3"/>
+<polygon points="385,560 377.2,549.2 392.8,549.2" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polygon points="385,466 392.8,476.8 377.2,476.8" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="721,560 721,475.6" fill="none" stroke="#555555" stroke-width="1.3" stroke-dasharray="5,3"/>
+<polygon points="721,466 728.8,476.8 713.2,476.8" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polyline points="1057,475.6 1057,550.4" fill="none" stroke="#555555" stroke-width="1.3" stroke-dasharray="5,3"/>
+<polygon points="1057,560 1049.2,549.2 1064.8,549.2" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<polygon points="1057,466 1064.8,476.8 1049.2,476.8" fill="#FFFFFF" stroke="#555555" stroke-width="1.1" stroke-linejoin="miter"/>
+<rect x="20" y="72" width="190" height="54" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="115" y="95.352" text-anchor="middle" font-size="15.2" fill="#000000">amba_sys_traffic_vseq</text>
+<text x="115" y="113.288" text-anchor="middle" font-size="15.2" fill="#000000">(mọi master song song)</text>
+<rect x="20" y="176" width="190" height="76" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="115" y="201.384" text-anchor="middle" font-size="15.2" fill="#000000">amba_sys_base_test</text>
+<text x="115" y="219.32" text-anchor="middle" font-size="15.2" fill="#000000">tạo cfg và env,</text>
+<text x="115" y="237.256" text-anchor="middle" font-size="15.2" fill="#000000">chạy traffic</text>
+<rect x="20" y="304" width="190" height="76" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="115" y="329.384" text-anchor="middle" font-size="15.2" fill="#000000">test của từng hệ</text>
+<text x="115" y="347.32" text-anchor="middle" font-size="15.2" fill="#000000">build_system():</text>
+<text x="115" y="365.256" text-anchor="middle" font-size="15.2" fill="#000000">cổng + address map</text>
+<rect x="238" y="72" width="252" height="54" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="364" y="95.352" text-anchor="middle" font-size="15.2" fill="#000000">vsqr: amba_sys_vsqr</text>
+<text x="364" y="113.288" text-anchor="middle" font-size="15.2" fill="#000000">axi / ahb / apb_sqr[cổng]</text>
+<rect x="556" y="72" width="330" height="54" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="721" y="95.352" text-anchor="middle" font-size="15.2" fill="#000000">amba_sys_scoreboard</text>
+<text x="721" y="113.288" text-anchor="middle" font-size="15.2" fill="#000000">(end-to-end, theo address map)</text>
+<rect x="960" y="72" width="252" height="54" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="1086" y="95.352" text-anchor="middle" font-size="15.2" fill="#000000">amba_sys_cfg</text>
+<text x="1086" y="113.288" text-anchor="middle" font-size="15.2" fill="#000000">ports[] + regions[]</text>
+<rect x="282" y="148" width="250" height="48" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="407" y="168.352" text-anchor="middle" font-size="15.2" fill="#000000">adapter của cổng master</text>
+<text x="407" y="186.288" text-anchor="middle" font-size="15.2" fill="#000000">amba_axi / ahb / apb_adapter</text>
+<rect x="910" y="148" width="250" height="48" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="1035" y="168.352" text-anchor="middle" font-size="15.2" fill="#000000">adapter của cổng slave</text>
+<text x="1035" y="186.288" text-anchor="middle" font-size="15.2" fill="#000000">amba_axi / ahb / apb_adapter</text>
+<rect x="250" y="284" width="130" height="36" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="315" y="307.32" text-anchor="middle" font-size="15.2" fill="#000000">master agent</text>
+<rect x="390" y="284" width="130" height="36" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="455" y="307.32" text-anchor="middle" font-size="15.2" fill="#000000">protocol checker</text>
+<rect x="250" y="326" width="130" height="36" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="315" y="349.32" text-anchor="middle" font-size="15.2" fill="#000000">coverage</text>
+<rect x="390" y="326" width="130" height="36" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="455" y="349.32" text-anchor="middle" font-size="15.2" fill="#000000">perf monitor</text>
+<rect x="586" y="284" width="130" height="36" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="651" y="307.32" text-anchor="middle" font-size="15.2" fill="#000000">passive agent</text>
+<rect x="726" y="284" width="130" height="36" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="791" y="307.32" text-anchor="middle" font-size="15.2" fill="#000000">protocol checker</text>
+<rect x="586" y="326" width="130" height="36" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="651" y="349.32" text-anchor="middle" font-size="15.2" fill="#000000">coverage</text>
+<rect x="726" y="326" width="130" height="36" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="791" y="349.32" text-anchor="middle" font-size="15.2" fill="#000000">perf monitor</text>
+<rect x="922" y="284" width="130" height="36" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="987" y="307.32" text-anchor="middle" font-size="15.2" fill="#000000">slave agent</text>
+<rect x="1062" y="284" width="130" height="36" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="1127" y="307.32" text-anchor="middle" font-size="15.2" fill="#000000">protocol checker</text>
+<rect x="922" y="326" width="130" height="36" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="987" y="349.32" text-anchor="middle" font-size="15.2" fill="#000000">coverage</text>
+<rect x="1062" y="326" width="130" height="36" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="1127" y="349.32" text-anchor="middle" font-size="15.2" fill="#000000">perf monitor</text>
+<rect x="238" y="404" width="974" height="46" fill="#E3C73B" stroke="#B8A12E" stroke-width="1"/>
+<text x="725" y="423.352" text-anchor="middle" font-size="15.2" fill="#000000">amba_sys_perf: băng thông, latency, độ bận và chu kỳ kẹt của mọi bus</text>
+<text x="725" y="441.288" text-anchor="middle" font-size="15.2" fill="#000000">→ báo cáo điểm nghẽn (HOT / STALL), CSV theo thời gian</text>
+<rect x="488" y="554" width="130" height="52" fill="#3434E0" stroke="#2828B0" stroke-width="1"/>
+<text x="553" y="576.16" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">interconnect</text>
+<text x="553" y="595.04" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">hoặc bridge</text>
+<rect x="824" y="554" width="130" height="52" fill="#3434E0" stroke="#2828B0" stroke-width="1"/>
+<text x="889" y="576.16" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">bridge hoặc</text>
+<text x="889" y="595.04" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">interconnect</text>
+<rect x="972" y="622" width="170" height="34" fill="#3434E0" stroke="#2828B0" stroke-width="1"/>
+<text x="1057" y="644.6" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">slave RTL (nếu có)</text>
+<text x="1222" y="30" text-anchor="end" font-size="16.5" font-weight="bold">uvm_test_top</text>
+<text x="127" y="283" text-anchor="start" font-size="14" font-style="italic">extends</text>
+<text x="1212" y="62" text-anchor="end" font-size="16" font-weight="bold">amba_sys_env</text>
+<text x="238" y="62" text-anchor="start" font-size="14.5" font-style="italic">mỗi cổng của hệ có một môi trường &lt;port&gt;_env (axi_env, ahb_env hoặc apb_env)</text>
+<text x="721" y="163" text-anchor="middle" font-size="14.5" font-style="italic">amba_sys_txn:</text>
+<text x="721" y="181" text-anchor="middle" font-size="14.5" font-style="italic">transaction chung</text>
+<text x="250" y="254" text-anchor="start" font-size="15.2" font-weight="bold">Cổng MASTER: &lt;port&gt;_env</text>
+<text x="250" y="273" text-anchor="start" font-size="14">VIP phát transaction lên bus</text>
+<text x="586" y="254" text-anchor="start" font-size="15.2" font-weight="bold">Cổng MONITOR: &lt;port&gt;_env</text>
+<text x="586" y="273" text-anchor="start" font-size="14">VIP chỉ quan sát một bus trung gian</text>
+<text x="922" y="254" text-anchor="start" font-size="15.2" font-weight="bold">Cổng SLAVE: &lt;port&gt;_env</text>
+<text x="922" y="273" text-anchor="start" font-size="14">VIP trả lời, hoặc quan sát slave RTL</text>
+<text x="20" y="529" text-anchor="start" font-size="16" font-weight="bold">testbench của hệ AMBA cần kiểm chứng</text>
+<text x="398" y="481" text-anchor="start" font-size="14.5" font-style="italic">virtual interface của từng cổng</text>
+<text x="398" y="498" text-anchor="start" font-size="14.5" font-style="italic">(config_db, khóa &lt;port&gt;_vif)</text>
+<text x="20" y="566" text-anchor="start" font-size="14.5" font-style="italic">Khối xanh: RTL của hệ.</text>
+<text x="20" y="585" text-anchor="start" font-size="14.5" font-style="italic">Khối trắng: cổng, tức một interface</text>
+<text x="20" y="604" text-anchor="start" font-size="14.5" font-style="italic">axi_if, ahb_if hoặc apb_if (có SVA).</text>
+<text x="20" y="623" text-anchor="start" font-size="14.5" font-style="italic">[ ]: bus trung gian.</text>
+</svg>

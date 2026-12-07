@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="122" viewBox="0 0 840 122" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="6" y="6" width="828" height="110" fill="#FFFFFF" stroke="#888888" stroke-width="1"/>
+<rect x="20" y="46" width="70" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="55" y="69.25" text-anchor="middle" font-size="15" fill="#000000">axi_m</text>
+<rect x="296" y="46" width="90" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="341" y="69.25" text-anchor="middle" font-size="15" fill="#000000">[ahb_bus]</text>
+<rect x="572" y="46" width="90" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="617" y="69.25" text-anchor="middle" font-size="15" fill="#000000">apb_mem</text>
+<line x1="90" y1="64" x2="118" y2="64" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="268" y1="64" x2="296" y2="64" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="386" y1="64" x2="414" y2="64" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="544" y1="64" x2="572" y2="64" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="662" y1="64" x2="690" y2="64" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<rect x="118" y="39" width="150" height="50" fill="#3434E0" stroke="#2828B0" stroke-width="1"/>
+<text x="193" y="60.4" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">AXI→AHB</text>
+<text x="193" y="78.1" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">(KasuganoSoraaa)</text>
+<rect x="414" y="39" width="130" height="50" fill="#3434E0" stroke="#2828B0" stroke-width="1"/>
+<text x="479" y="60.4" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">AHB→APB</text>
+<text x="479" y="78.1" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">(Roa Logic)</text>
+<rect x="690" y="46" width="130" height="36" fill="#D9D9D9" stroke="#666666" stroke-width="1"/>
+<text x="755" y="69.25" text-anchor="middle" font-size="15" fill="#000000">apb_mem_slave</text>
+<text x="16" y="28" text-anchor="start" font-size="15" font-weight="bold">amba_tb_top</text>
+<text x="420" y="106" text-anchor="middle" font-size="13.5" font-style="italic">Khối xanh: RTL của bên thứ ba; khối xám: RTL của testbench; khối trắng: cổng của VIP; [ ]: bus trung gian (cổng MONITOR)</text>
+</svg>

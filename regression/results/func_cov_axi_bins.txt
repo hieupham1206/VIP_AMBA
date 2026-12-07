@@ -1,0 +1,430 @@
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------
+Covergroup                                             Metric      Goal/ Status                    
+                                                                At Least                           
+----------------------------------------------------------------------------------------------------
+ TYPE /axi_pkg/axi_coverage/cg_axi_trans               100.0%        100 Covered                   
+    Coverpoint cg_axi_trans::cp_trans_type             100.0%        100 Covered                   
+    Coverpoint cg_axi_trans::cp_burst                  100.0%        100 Covered                   
+    Coverpoint cg_axi_trans::cp_size                   100.0%        100 Covered                   
+    Coverpoint cg_axi_trans::cp_len                    100.0%        100 Covered                   
+    Coverpoint cg_axi_trans::cp_id                     100.0%        100 Covered                   
+    Coverpoint cg_axi_trans::cp_lock                   100.0%        100 Covered                   
+    Coverpoint cg_axi_trans::cp_resp                   100.0%        100 Covered                   
+    Coverpoint cg_axi_trans::cp_strb                   100.0%        100 Covered                   
+    Cross cg_axi_trans::cx_type_burst                  100.0%        100 Covered                   
+    Cross cg_axi_trans::cx_type_size                   100.0%        100 Covered                   
+    Cross cg_axi_trans::cx_type_len                    100.0%        100 Covered                   
+    Cross cg_axi_trans::cx_burst_len                   100.0%        100 Covered                   
+    Cross cg_axi_trans::cx_burst_size                  100.0%        100 Covered                   
+    Cross cg_axi_trans::cx_type_lock                   100.0%        100 Covered                   
+    Cross cg_axi_trans::cx_lock_resp                   100.0%        100 Covered                   
+ CLASS axi_coverage
+ Covergroup instance uvm_test_top.env.coverage.cg_axi_trans 
+                                                       100.0%        100 Covered                   
+    Coverpoint cp_trans_type                           100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin read                                         2928          1 Covered                   
+        bin write                                        2878          1 Covered                   
+    Coverpoint cp_burst                                100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin fixed                                         658          1 Covered                   
+        bin incr                                         4762          1 Covered                   
+        bin wrap                                          386          1 Covered                   
+    Coverpoint cp_size                                 100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin size[0]                                      1177          1 Covered                   
+        bin size[1]                                       910          1 Covered                   
+        bin size[2]                                      3719          1 Covered                   
+    Coverpoint cp_len                                  100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin single                                       2453          1 Covered                   
+        bin short_len                                     843          1 Covered                   
+        bin mid_len                                      1140          1 Covered                   
+        bin long_len                                     1370          1 Covered                   
+    Coverpoint cp_id                                   100.0%        100 Covered                   
+        covered/total bins:                                16         16                           
+        missing/total bins:                                 0         16                           
+        bin id[0]                                        2793          1 Covered                   
+        bin id[1]                                         447          1 Covered                   
+        bin id[2]                                         426          1 Covered                   
+        bin id[3]                                         437          1 Covered                   
+        bin id[4]                                         432          1 Covered                   
+        bin id[5]                                         420          1 Covered                   
+        bin id[6]                                         403          1 Covered                   
+        bin id[7]                                         385          1 Covered                   
+        bin id[8]                                          11          1 Covered                   
+        bin id[9]                                          13          1 Covered                   
+        bin id[10]                                          4          1 Covered                   
+        bin id[11]                                         10          1 Covered                   
+        bin id[12]                                         15          1 Covered                   
+        bin id[13]                                          1          1 Covered                   
+        bin id[14]                                          4          1 Covered                   
+        bin id[15]                                          5          1 Covered                   
+    Coverpoint cp_lock                                 100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin normal                                       5772          1 Covered                   
+        bin exclusive                                      34          1 Covered                   
+    Coverpoint cp_resp                                 100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin okay                                         5760          1 Covered                   
+        bin exokay                                         22          1 Covered                   
+        bin slverr                                         15          1 Covered                   
+        bin decerr                                          9          1 Covered                   
+    Coverpoint cp_strb                                 100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin full                                         1397          1 Covered                   
+        bin sparse                                        188          1 Covered                   
+        bin empty_beat                                   1293          1 Covered                   
+    Cross cx_type_burst                                100.0%        100 Covered                   
+        covered/total bins:                                 6          6                           
+        missing/total bins:                                 0          6                           
+        bin <read,incr>                                  2404          1 Covered                   
+        bin <write,incr>                                 2358          1 Covered                   
+        bin <read,wrap>                                   209          1 Covered                   
+        bin <write,wrap>                                  177          1 Covered                   
+        bin <read,fixed>                                  315          1 Covered                   
+        bin <write,fixed>                                 343          1 Covered                   
+    Cross cx_type_size                                 100.0%        100 Covered                   
+        covered/total bins:                                 6          6                           
+        missing/total bins:                                 0          6                           
+        bin <read,size[2]>                               1923          1 Covered                   
+        bin <write,size[2]>                              1796          1 Covered                   
+        bin <read,size[1]>                                462          1 Covered                   
+        bin <write,size[1]>                               448          1 Covered                   
+        bin <read,size[0]>                                543          1 Covered                   
+        bin <write,size[0]>                               634          1 Covered                   
+    Cross cx_type_len                                  100.0%        100 Covered                   
+        covered/total bins:                                 8          8                           
+        missing/total bins:                                 0          8                           
+        bin <read,single>                                1257          1 Covered                   
+        bin <write,single>                               1196          1 Covered                   
+        bin <write,short_len>                             432          1 Covered                   
+        bin <write,mid_len>                               536          1 Covered                   
+        bin <read,short_len>                              411          1 Covered                   
+        bin <read,mid_len>                                604          1 Covered                   
+        bin <read,long_len>                               656          1 Covered                   
+        bin <write,long_len>                              714          1 Covered                   
+    Cross cx_burst_len                                 100.0%        100 Covered                   
+        covered/total bins:                                 9          9                           
+        missing/total bins:                                 0          9                           
+        bin <incr,single>                                2421          1 Covered                   
+        ignore_bin too_long                                 0            ZERO                      
+        ignore_bin wrap_single                              0            ZERO                      
+        bin <incr,mid_len>                                440          1 Covered                   
+        bin <incr,short_len>                              531          1 Covered                   
+        bin <wrap,mid_len>                                193          1 Covered                   
+        bin <fixed,short_len>                             119          1 Covered                   
+        bin <fixed,mid_len>                               507          1 Covered                   
+        bin <incr,long_len>                              1370          1 Covered                   
+        bin <wrap,short_len>                              193          1 Covered                   
+        bin <fixed,single>                                 32          1 Covered                   
+    Cross cx_burst_size                                100.0%        100 Covered                   
+        covered/total bins:                                 9          9                           
+        missing/total bins:                                 0          9                           
+        bin <incr,size[2]>                               3503          1 Covered                   
+        bin <wrap,size[1]>                                 96          1 Covered                   
+        bin <fixed,size[0]>                               332          1 Covered                   
+        bin <fixed,size[1]>                               199          1 Covered                   
+        bin <fixed,size[2]>                               127          1 Covered                   
+        bin <incr,size[0]>                                644          1 Covered                   
+        bin <incr,size[1]>                                615          1 Covered                   
+        bin <wrap,size[0]>                                201          1 Covered                   
+        bin <wrap,size[2]>                                 89          1 Covered                   
+    Cross cx_type_lock                                 100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin <read,normal>                                2911          1 Covered                   
+        bin <write,normal>                               2861          1 Covered                   
+        bin <read,exclusive>                               17          1 Covered                   
+        bin <write,exclusive>                              17          1 Covered                   
+    Cross cx_lock_resp                                 100.0%        100 Covered                   
+        covered/total bins:                                 7          7                           
+        missing/total bins:                                 0          7                           
+        bin <normal,okay>                                5759          1 Covered                   
+        bin <normal,slverr>                                 8          1 Covered                   
+        ignore_bin exokay_normal                            1            Occurred                  
+        bin <exclusive,exokay>                             21          1 Covered                   
+        bin <exclusive,okay>                                1          1 Covered                   
+        bin <normal,decerr>                                 4          1 Covered                   
+        bin <exclusive,slverr>                              7          1 Covered                   
+        bin <exclusive,decerr>                              5          1 Covered                   
+ TYPE /axi_pkg/axi_coverage/cg_axi_addr                100.0%        100 Covered                   
+    Coverpoint cg_axi_addr::cp_align                   100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin aligned                                      4899          1 Covered                   
+        bin unaligned                                     907          1 Covered                   
+    Coverpoint cg_axi_addr::cp_page                    100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin page_start                                    708          1 Covered                   
+        bin page_middle                                  5042          1 Covered                   
+        bin page_end                                       56          1 Covered                   
+    Cross cg_axi_addr::cx_align_page                   100.0%        100 Covered                   
+        covered/total bins:                                 6          6                           
+        missing/total bins:                                 0          6                           
+        bin <aligned,page_middle>                        4308          1 Covered                   
+        bin <unaligned,page_middle>                       734          1 Covered                   
+        bin <aligned,page_start>                          545          1 Covered                   
+        bin <unaligned,page_start>                        163          1 Covered                   
+        bin <aligned,page_end>                             46          1 Covered                   
+        bin <unaligned,page_end>                           10          1 Covered                   
+ CLASS axi_coverage
+ Covergroup instance uvm_test_top.env.coverage.cg_axi_addr 
+                                                       100.0%        100 Covered                   
+    Coverpoint cp_align                                100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin aligned                                      4899          1 Covered                   
+        bin unaligned                                     907          1 Covered                   
+    Coverpoint cp_page                                 100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin page_start                                    708          1 Covered                   
+        bin page_middle                                  5042          1 Covered                   
+        bin page_end                                       56          1 Covered                   
+    Cross cx_align_page                                100.0%        100 Covered                   
+        covered/total bins:                                 6          6                           
+        missing/total bins:                                 0          6                           
+        bin <aligned,page_middle>                        4308          1 Covered                   
+        bin <unaligned,page_middle>                       734          1 Covered                   
+        bin <aligned,page_start>                          545          1 Covered                   
+        bin <unaligned,page_start>                        163          1 Covered                   
+        bin <aligned,page_end>                             46          1 Covered                   
+        bin <unaligned,page_end>                           10          1 Covered                   
+ TYPE /axi_pkg/axi_coverage/cg_axi_timing              100.0%        100 Covered                   
+    Coverpoint cg_axi_timing::cp_trans_type            100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin read                                         2928          1 Covered                   
+        bin write                                        2878          1 Covered                   
+    Coverpoint cg_axi_timing::cp_delay                 100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin back2back                                     706          1 Covered                   
+        bin short_gap                                    1510          1 Covered                   
+        bin mid_gap                                       381          1 Covered                   
+        bin long_gap                                     3209          1 Covered                   
+    Coverpoint cg_axi_timing::cp_resp_delay            100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin fast                                          931          1 Covered                   
+        bin short_lat                                    2783          1 Covered                   
+        bin mid_lat                                      1751          1 Covered                   
+        bin long_lat                                      341          1 Covered                   
+    Cross cg_axi_timing::cx_type_resp_delay            100.0%        100 Covered                   
+        covered/total bins:                                 8          8                           
+        missing/total bins:                                 0          8                           
+        bin <read,fast>                                   644          1 Covered                   
+        bin <write,fast>                                  287          1 Covered                   
+        bin <write,short_lat>                            1655          1 Covered                   
+        bin <write,mid_lat>                               930          1 Covered                   
+        bin <write,long_lat>                                6          1 Covered                   
+        bin <read,short_lat>                             1128          1 Covered                   
+        bin <read,mid_lat>                                821          1 Covered                   
+        bin <read,long_lat>                               335          1 Covered                   
+ CLASS axi_coverage
+ Covergroup instance uvm_test_top.env.coverage.cg_axi_timing 
+                                                       100.0%        100 Covered                   
+    Coverpoint cp_trans_type                           100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin read                                         2928          1 Covered                   
+        bin write                                        2878          1 Covered                   
+    Coverpoint cp_delay                                100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin back2back                                     706          1 Covered                   
+        bin short_gap                                    1510          1 Covered                   
+        bin mid_gap                                       381          1 Covered                   
+        bin long_gap                                     3209          1 Covered                   
+    Coverpoint cp_resp_delay                           100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin fast                                          931          1 Covered                   
+        bin short_lat                                    2783          1 Covered                   
+        bin mid_lat                                      1751          1 Covered                   
+        bin long_lat                                      341          1 Covered                   
+    Cross cx_type_resp_delay                           100.0%        100 Covered                   
+        covered/total bins:                                 8          8                           
+        missing/total bins:                                 0          8                           
+        bin <read,fast>                                   644          1 Covered                   
+        bin <write,fast>                                  287          1 Covered                   
+        bin <write,short_lat>                            1655          1 Covered                   
+        bin <write,mid_lat>                               930          1 Covered                   
+        bin <write,long_lat>                                6          1 Covered                   
+        bin <read,short_lat>                             1128          1 Covered                   
+        bin <read,mid_lat>                                821          1 Covered                   
+        bin <read,long_lat>                               335          1 Covered                   
+ TYPE /axi_pkg/axi_coverage/cg_axi_attr                100.0%        100 Covered                   
+    Coverpoint cg_axi_attr::cp_qos                     100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin qos_0                                        3530          1 Covered                   
+        bin qos_other                                    2276          1 Covered                   
+    Coverpoint cg_axi_attr::cp_region                  100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin region_0                                     3406          1 Covered                   
+        bin region_other                                 2400          1 Covered                   
+    Coverpoint cg_axi_attr::cp_cache                   100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin device                                       3822          1 Covered                   
+        bin normal_noncacheable                           496          1 Covered                   
+        bin cacheable                                    1488          1 Covered                   
+    Coverpoint cg_axi_attr::cp_prot                    100.0%        100 Covered                   
+        covered/total bins:                                 8          8                           
+        missing/total bins:                                 0          8                           
+        bin prot[0]                                      3742          1 Covered                   
+        bin prot[1]                                       272          1 Covered                   
+        bin prot[2]                                       216          1 Covered                   
+        bin prot[3]                                       396          1 Covered                   
+        bin prot[4]                                       288          1 Covered                   
+        bin prot[5]                                       248          1 Covered                   
+        bin prot[6]                                       308          1 Covered                   
+        bin prot[7]                                       336          1 Covered                   
+ CLASS axi_coverage
+ Covergroup instance uvm_test_top.env.coverage.cg_axi_attr 
+                                                       100.0%        100 Covered                   
+    Coverpoint cp_qos                                  100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin qos_0                                        3530          1 Covered                   
+        bin qos_other                                    2276          1 Covered                   
+    Coverpoint cp_region                               100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin region_0                                     3406          1 Covered                   
+        bin region_other                                 2400          1 Covered                   
+    Coverpoint cp_cache                                100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin device                                       3822          1 Covered                   
+        bin normal_noncacheable                           496          1 Covered                   
+        bin cacheable                                    1488          1 Covered                   
+    Coverpoint cp_prot                                 100.0%        100 Covered                   
+        covered/total bins:                                 8          8                           
+        missing/total bins:                                 0          8                           
+        bin prot[0]                                      3742          1 Covered                   
+        bin prot[1]                                       272          1 Covered                   
+        bin prot[2]                                       216          1 Covered                   
+        bin prot[3]                                       396          1 Covered                   
+        bin prot[4]                                       288          1 Covered                   
+        bin prot[5]                                       248          1 Covered                   
+        bin prot[6]                                       308          1 Covered                   
+        bin prot[7]                                       336          1 Covered                   
+ TYPE /axi_pkg/axi_coverage/cg_unaligned_transfers     100.0%        100 Covered                   
+    Coverpoint cg_unaligned_transfers::cp_size         100.0%        100 Covered                   
+    Coverpoint cg_unaligned_transfers::cp_unaligned 
+                                                       100.0%        100 Covered                   
+    Cross cg_unaligned_transfers::cx_size_unaligned 
+                                                       100.0%        100 Covered                   
+ CLASS axi_coverage
+ Covergroup instance uvm_test_top.env.coverage.cg_unaligned_transfers 
+                                                       100.0%        100 Covered                   
+    Coverpoint cp_size                                 100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin size[1]                                       910          1 Covered                   
+        bin size[2]                                      3719          1 Covered                   
+    Coverpoint cp_unaligned                            100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin aligned                                      3722          1 Covered                   
+        bin unaligned                                     907          1 Covered                   
+    Cross cx_size_unaligned                            100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin <size[2],aligned>                            3154          1 Covered                   
+        bin <size[2],unaligned>                           565          1 Covered                   
+        bin <size[1],aligned>                             568          1 Covered                   
+        bin <size[1],unaligned>                           342          1 Covered                   
+ TYPE /axi_pkg/axi_coverage/cg_axi_lite                100.0%        100 Covered                   
+    Coverpoint cg_axi_lite::cp_trans_type              100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin read                                          141          1 Covered                   
+        bin write                                         159          1 Covered                   
+    Coverpoint cg_axi_lite::cp_resp                    100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin okay                                          224          1 Covered                   
+        bin slverr                                         41          1 Covered                   
+        bin decerr                                         35          1 Covered                   
+    Coverpoint cg_axi_lite::cp_strb                    100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin full                                           39          1 Covered                   
+        bin sparse                                         89          1 Covered                   
+        bin empty                                          31          1 Covered                   
+    Coverpoint cg_axi_lite::cp_prot                    100.0%        100 Covered                   
+        covered/total bins:                                 8          8                           
+        missing/total bins:                                 0          8                           
+        bin prot[0]                                        35          1 Covered                   
+        bin prot[1]                                        36          1 Covered                   
+        bin prot[2]                                        38          1 Covered                   
+        bin prot[3]                                        48          1 Covered                   
+        bin prot[4]                                        35          1 Covered                   
+        bin prot[5]                                        31          1 Covered                   
+        bin prot[6]                                        33          1 Covered                   
+        bin prot[7]                                        44          1 Covered                   
+    Cross cg_axi_lite::cx_type_resp                    100.0%        100 Covered                   
+        covered/total bins:                                 6          6                           
+        missing/total bins:                                 0          6                           
+        bin <read,okay>                                    99          1 Covered                   
+        bin <write,okay>                                  125          1 Covered                   
+        bin <read,slverr>                                  20          1 Covered                   
+        bin <write,slverr>                                 21          1 Covered                   
+        bin <read,decerr>                                  22          1 Covered                   
+        bin <write,decerr>                                 13          1 Covered                   
+ CLASS axi_coverage
+ Covergroup instance uvm_test_top.env.coverage.cg_axi_lite 
+                                                       100.0%        100 Covered                   
+    Coverpoint cp_trans_type                           100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin read                                          141          1 Covered                   
+        bin write                                         159          1 Covered                   
+    Coverpoint cp_resp                                 100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin okay                                          224          1 Covered                   
+        bin slverr                                         41          1 Covered                   
+        bin decerr                                         35          1 Covered                   
+    Coverpoint cp_strb                                 100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin full                                           39          1 Covered                   
+        bin sparse                                         89          1 Covered                   
+        bin empty                                          31          1 Covered                   
+    Coverpoint cp_prot                                 100.0%        100 Covered                   
+        covered/total bins:                                 8          8                           
+        missing/total bins:                                 0          8                           
+        bin prot[0]                                        35          1 Covered                   
+        bin prot[1]                                        36          1 Covered                   
+        bin prot[2]                                        38          1 Covered                   
+        bin prot[3]                                        48          1 Covered                   
+        bin prot[4]                                        35          1 Covered                   
+        bin prot[5]                                        31          1 Covered                   
+        bin prot[6]                                        33          1 Covered                   
+        bin prot[7]                                        44          1 Covered                   
+    Cross cx_type_resp                                 100.0%        100 Covered                   
+        covered/total bins:                                 6          6                           
+        missing/total bins:                                 0          6                           
+        bin <read,okay>                                    99          1 Covered                   
+        bin <write,okay>                                  125          1 Covered                   
+        bin <read,slverr>                                  20          1 Covered                   
+        bin <write,slverr>                                 21          1 Covered                   
+        bin <read,decerr>                                  22          1 Covered                   
+        bin <write,decerr>                                 13          1 Covered                   
+
+TOTAL COVERGROUP COVERAGE: 100.0%  COVERGROUP TYPES: 6

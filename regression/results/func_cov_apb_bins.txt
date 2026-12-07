@@ -1,0 +1,245 @@
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------
+Covergroup                                             Metric      Goal/ Status                    
+                                                                At Least                           
+----------------------------------------------------------------------------------------------------
+ TYPE /apb_pkg/apb_coverage/apb_transfer_cg            100.0%        100 Covered                   
+    Coverpoint apb_transfer_cg::cp_direction           100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin read                                         1632          1 Covered                   
+        bin write                                        1712          1 Covered                   
+    Coverpoint apb_transfer_cg::cp_response            100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin okay                                         3333          1 Covered                   
+        bin slverr                                         11          1 Covered                   
+    Coverpoint apb_transfer_cg::cp_addr_align          100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin aligned                                      3341          1 Covered                   
+        bin unaligned                                       3          1 Covered                   
+    Coverpoint apb_transfer_cg::cp_wdata               100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin all_zero                                      306          1 Covered                   
+        bin all_ones                                        1          1 Covered                   
+        bin mixed                                        1405          1 Covered                   
+    Coverpoint apb_transfer_cg::cp_idle                100.0%        100 Covered                   
+        covered/total bins:                                 5          5                           
+        missing/total bins:                                 0          5                           
+        bin back2back                                    1956          1 Covered                   
+        bin one                                           380          1 Covered                   
+        bin two                                           252          1 Covered                   
+        bin short_gap                                     318          1 Covered                   
+        bin long_gap                                      438          1 Covered                   
+    Coverpoint apb_transfer_cg::cp_wait                100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin none                                         2363          1 Covered                   
+        bin one                                           464          1 Covered                   
+        bin few                                           492          1 Covered                   
+        bin many                                           25          1 Covered                   
+    Cross apb_transfer_cg::cx_dir_resp                 100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin <read,okay>                                  1629          1 Covered                   
+        bin <write,okay>                                 1704          1 Covered                   
+        bin <write,slverr>                                  8          1 Covered                   
+        bin <read,slverr>                                   3          1 Covered                   
+    Cross apb_transfer_cg::cx_dir_wait                 100.0%        100 Covered                   
+        covered/total bins:                                 8          8                           
+        missing/total bins:                                 0          8                           
+        bin <read,none>                                  1162          1 Covered                   
+        bin <write,none>                                 1201          1 Covered                   
+        bin <read,few>                                    244          1 Covered                   
+        bin <write,few>                                   248          1 Covered                   
+        bin <write,one>                                   248          1 Covered                   
+        bin <read,one>                                    216          1 Covered                   
+        bin <read,many>                                    10          1 Covered                   
+        bin <write,many>                                   15          1 Covered                   
+ CLASS apb_coverage
+ Covergroup instance uvm_test_top.env.coverage.apb_transfer_cg 
+                                                       100.0%        100 Covered                   
+    Coverpoint cp_direction                            100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin read                                         1632          1 Covered                   
+        bin write                                        1712          1 Covered                   
+    Coverpoint cp_response                             100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin okay                                         3333          1 Covered                   
+        bin slverr                                         11          1 Covered                   
+    Coverpoint cp_addr_align                           100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin aligned                                      3341          1 Covered                   
+        bin unaligned                                       3          1 Covered                   
+    Coverpoint cp_wdata                                100.0%        100 Covered                   
+        covered/total bins:                                 3          3                           
+        missing/total bins:                                 0          3                           
+        bin all_zero                                      306          1 Covered                   
+        bin all_ones                                        1          1 Covered                   
+        bin mixed                                        1405          1 Covered                   
+    Coverpoint cp_idle                                 100.0%        100 Covered                   
+        covered/total bins:                                 5          5                           
+        missing/total bins:                                 0          5                           
+        bin back2back                                    1956          1 Covered                   
+        bin one                                           380          1 Covered                   
+        bin two                                           252          1 Covered                   
+        bin short_gap                                     318          1 Covered                   
+        bin long_gap                                      438          1 Covered                   
+    Coverpoint cp_wait                                 100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin none                                         2363          1 Covered                   
+        bin one                                           464          1 Covered                   
+        bin few                                           492          1 Covered                   
+        bin many                                           25          1 Covered                   
+    Cross cx_dir_resp                                  100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin <read,okay>                                  1629          1 Covered                   
+        bin <write,okay>                                 1704          1 Covered                   
+        bin <write,slverr>                                  8          1 Covered                   
+        bin <read,slverr>                                   3          1 Covered                   
+    Cross cx_dir_wait                                  100.0%        100 Covered                   
+        covered/total bins:                                 8          8                           
+        missing/total bins:                                 0          8                           
+        bin <read,none>                                  1162          1 Covered                   
+        bin <write,none>                                 1201          1 Covered                   
+        bin <read,few>                                    244          1 Covered                   
+        bin <write,few>                                   248          1 Covered                   
+        bin <write,one>                                   248          1 Covered                   
+        bin <read,one>                                    216          1 Covered                   
+        bin <read,many>                                    10          1 Covered                   
+        bin <write,many>                                   15          1 Covered                   
+ TYPE /apb_pkg/apb_coverage/apb4_cg                    100.0%        100 Covered                   
+    Coverpoint apb4_cg::cp_strb                        100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin no_lane                                        46          1 Covered                   
+        bin one_lane                                      244          1 Covered                   
+        bin some_lanes                                    612          1 Covered                   
+        bin all_lanes                                     810          1 Covered                   
+    Coverpoint apb4_cg::cp_prot                        100.0%        100 Covered                   
+        covered/total bins:                                 8          8                           
+        missing/total bins:                                 0          8                           
+        bin prot[0]                                      1590          1 Covered                   
+        bin prot[1]                                       258          1 Covered                   
+        bin prot[2]                                       236          1 Covered                   
+        bin prot[3]                                       254          1 Covered                   
+        bin prot[4]                                       254          1 Covered                   
+        bin prot[5]                                       280          1 Covered                   
+        bin prot[6]                                       234          1 Covered                   
+        bin prot[7]                                       238          1 Covered                   
+    Coverpoint apb4_cg::#coverpoint__0#                100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin auto[APB_READ]                               1632          1 Covered                   
+        bin auto[APB_WRITE]                              1712          1 Covered                   
+    Cross apb4_cg::cx_dir_prot                         100.0%        100 Covered                   
+        covered/total bins:                                16         16                           
+        missing/total bins:                                 0         16                           
+        bin <auto[APB_READ],prot[0]>                      797          1 Covered                   
+        bin <auto[APB_WRITE],prot[0]>                     793          1 Covered                   
+        bin <auto[APB_READ],prot[1]>                      132          1 Covered                   
+        bin <auto[APB_WRITE],prot[1]>                     126          1 Covered                   
+        bin <auto[APB_READ],prot[2]>                      108          1 Covered                   
+        bin <auto[APB_READ],prot[4]>                      124          1 Covered                   
+        bin <auto[APB_WRITE],prot[4]>                     130          1 Covered                   
+        bin <auto[APB_WRITE],prot[5]>                     157          1 Covered                   
+        bin <auto[APB_READ],prot[7]>                      113          1 Covered                   
+        bin <auto[APB_WRITE],prot[7]>                     125          1 Covered                   
+        bin <auto[APB_WRITE],prot[2]>                     128          1 Covered                   
+        bin <auto[APB_READ],prot[3]>                      116          1 Covered                   
+        bin <auto[APB_WRITE],prot[3]>                     138          1 Covered                   
+        bin <auto[APB_READ],prot[5]>                      123          1 Covered                   
+        bin <auto[APB_READ],prot[6]>                      119          1 Covered                   
+        bin <auto[APB_WRITE],prot[6]>                     115          1 Covered                   
+ CLASS apb_coverage
+ Covergroup instance uvm_test_top.env.coverage.apb4_cg 
+                                                       100.0%        100 Covered                   
+    Coverpoint cp_strb                                 100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin no_lane                                        46          1 Covered                   
+        bin one_lane                                      244          1 Covered                   
+        bin some_lanes                                    612          1 Covered                   
+        bin all_lanes                                     810          1 Covered                   
+    Coverpoint cp_prot                                 100.0%        100 Covered                   
+        covered/total bins:                                 8          8                           
+        missing/total bins:                                 0          8                           
+        bin prot[0]                                      1590          1 Covered                   
+        bin prot[1]                                       258          1 Covered                   
+        bin prot[2]                                       236          1 Covered                   
+        bin prot[3]                                       254          1 Covered                   
+        bin prot[4]                                       254          1 Covered                   
+        bin prot[5]                                       280          1 Covered                   
+        bin prot[6]                                       234          1 Covered                   
+        bin prot[7]                                       238          1 Covered                   
+    Coverpoint #coverpoint__0#                         100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin auto[APB_READ]                               1632          1 Covered                   
+        bin auto[APB_WRITE]                              1712          1 Covered                   
+    Cross cx_dir_prot                                  100.0%        100 Covered                   
+        covered/total bins:                                16         16                           
+        missing/total bins:                                 0         16                           
+        bin <auto[APB_READ],prot[0]>                      797          1 Covered                   
+        bin <auto[APB_WRITE],prot[0]>                     793          1 Covered                   
+        bin <auto[APB_READ],prot[1]>                      132          1 Covered                   
+        bin <auto[APB_WRITE],prot[1]>                     126          1 Covered                   
+        bin <auto[APB_READ],prot[2]>                      108          1 Covered                   
+        bin <auto[APB_READ],prot[4]>                      124          1 Covered                   
+        bin <auto[APB_WRITE],prot[4]>                     130          1 Covered                   
+        bin <auto[APB_WRITE],prot[5]>                     157          1 Covered                   
+        bin <auto[APB_READ],prot[7]>                      113          1 Covered                   
+        bin <auto[APB_WRITE],prot[7]>                     125          1 Covered                   
+        bin <auto[APB_WRITE],prot[2]>                     128          1 Covered                   
+        bin <auto[APB_READ],prot[3]>                      116          1 Covered                   
+        bin <auto[APB_WRITE],prot[3]>                     138          1 Covered                   
+        bin <auto[APB_READ],prot[5]>                      123          1 Covered                   
+        bin <auto[APB_READ],prot[6]>                      119          1 Covered                   
+        bin <auto[APB_WRITE],prot[6]>                     115          1 Covered                   
+ TYPE /apb_pkg/apb_coverage/apb_back2back_cg           100.0%        100 Covered                   
+    Coverpoint apb_back2back_cg::cp_prev_dir           100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin read                                          958          1 Covered                   
+        bin write                                         998          1 Covered                   
+    Coverpoint apb_back2back_cg::cp_curr_dir           100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin read                                          969          1 Covered                   
+        bin write                                         987          1 Covered                   
+    Cross apb_back2back_cg::cx_b2b                     100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin <write,read>                                  715          1 Covered                   
+        bin <read,read>                                   254          1 Covered                   
+        bin <write,write>                                 283          1 Covered                   
+        bin <read,write>                                  704          1 Covered                   
+ CLASS apb_coverage
+ Covergroup instance uvm_test_top.env.coverage.apb_back2back_cg 
+                                                       100.0%        100 Covered                   
+    Coverpoint cp_prev_dir                             100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin read                                          958          1 Covered                   
+        bin write                                         998          1 Covered                   
+    Coverpoint cp_curr_dir                             100.0%        100 Covered                   
+        covered/total bins:                                 2          2                           
+        missing/total bins:                                 0          2                           
+        bin read                                          969          1 Covered                   
+        bin write                                         987          1 Covered                   
+    Cross cx_b2b                                       100.0%        100 Covered                   
+        covered/total bins:                                 4          4                           
+        missing/total bins:                                 0          4                           
+        bin <write,read>                                  715          1 Covered                   
+        bin <read,read>                                   254          1 Covered                   
+        bin <write,write>                                 283          1 Covered                   
+        bin <read,write>                                  704          1 Covered                   
+
+TOTAL COVERGROUP COVERAGE: 100.0%  COVERGROUP TYPES: 3

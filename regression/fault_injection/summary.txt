@@ -1,0 +1,6 @@
+20 faults, 20 detected
+  checker    11
+  SVA        7
+  timeout    4
+  scoreboard 9
+  read-back  6

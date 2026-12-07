@@ -1,0 +1,21 @@
+apb  full             cpu    6.94 s (runs 7.20/7.16/6.77/6.69/6.94)  100.0% of full  sim time 802495 ns
+apb  no SVA           cpu    6.52 s (runs 6.41/6.53/6.48/6.52/6.62)   93.9% of full  sim time 802495 ns
+apb  no checker       cpu    6.27 s (runs 6.28/6.27/6.19/6.25/6.27)   90.3% of full  sim time 802495 ns
+apb  no scoreboard    cpu    6.72 s (runs 6.72/6.48/6.77/6.84/6.55)   96.8% of full  sim time 802495 ns
+apb  no coverage      cpu    6.69 s (runs 6.69/6.67/6.75/6.69/6.64)   96.4% of full  sim time 802495 ns
+apb  no perf monitor  cpu    6.81 s (runs 6.81/6.89/6.81/6.55/6.77)   98.2% of full  sim time 802495 ns
+apb  agents only      cpu    5.55 s (runs 5.44/5.56/5.47/5.55/5.59)   80.0% of full  sim time 802495 ns
+ahb  full             cpu    6.19 s (runs 6.19/6.27/6.20/6.19/6.16)  100.0% of full  sim time 970755 ns
+ahb  no SVA           cpu    5.91 s (runs 5.91/5.88/5.88/5.94/5.92)   95.5% of full  sim time 970755 ns
+ahb  no checker       cpu    5.42 s (runs 5.34/5.42/5.41/5.50/5.44)   87.6% of full  sim time 970755 ns
+ahb  no scoreboard    cpu    5.98 s (runs 6.02/6.11/5.98/5.97/5.97)   96.7% of full  sim time 970755 ns
+ahb  no coverage      cpu    5.95 s (runs 5.97/6.03/5.94/5.86/5.95)   96.2% of full  sim time 970755 ns
+ahb  no perf monitor  cpu    6.14 s (runs 6.14/6.19/6.16/6.14/6.12)   99.2% of full  sim time 970755 ns
+ahb  agents only      cpu    4.75 s (runs 4.73/4.70/4.77/4.75/4.75)   76.8% of full  sim time 970755 ns
+axi  full             cpu    4.41 s (runs 4.41/4.41/4.39/4.42/4.30)  100.0% of full  sim time 1034875 ns
+axi  no SVA           cpu    4.23 s (runs 4.23/4.27/4.16/4.22/4.23)   96.1% of full  sim time 1034875 ns
+axi  no checker       cpu    2.95 s (runs 2.95/2.94/3.00/2.97/2.95)   67.0% of full  sim time 1034875 ns
+axi  no scoreboard    cpu    4.34 s (runs 4.31/4.31/4.39/4.34/4.34)   98.6% of full  sim time 1034875 ns
+axi  no coverage      cpu    4.34 s (runs 4.34/4.34/4.30/4.34/4.34)   98.6% of full  sim time 1034875 ns
+axi  no perf monitor  cpu    4.20 s (runs 4.20/4.19/4.36/4.19/4.25)   95.4% of full  sim time 1034875 ns
+axi  agents only      cpu    2.62 s (runs 2.66/2.61/2.70/2.61/2.62)   59.6% of full  sim time 1034875 ns

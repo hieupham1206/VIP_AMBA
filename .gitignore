@@ -1,0 +1,82 @@
+# File build va chay cua QuestaSim/ModelSim (script chay tu tao lai)
+work/
+work_nosva/
+work_cost/
+logs/
+ucdb/
+covhtmlreport*/
+*.ucdb
+*.vcd
+*.wlf
+wlf*
+transcript
+vsim.dbg
+vcover.log
+cov_details.txt
+cov_excluded.txt
+compile_test.log
+*.err
+*.runlog
+
+# Ket qua regression: chi giu file tom tat
+regression/results/*
+!regression/results/summary.txt
+!regression/results/results.csv
+!regression/results/rtl_cov_totals.txt
+!regression/results/rtl_cov_bydu.txt
+!regression/results/func_cov_*.txt
+
+# File cu con sot
+/trash/
+/run_all_coverage.bat
+rtl_demo/sim/scratch/
+rtl_demo/sim/run_and_merge_all.py
+rtl_demo/sim/cov_master_*.txt
+rtl_demo/sim/cov_du_breakdown.txt
+
+# Thu vien UNISIM cua Xilinx (khong dung nua: IP Vivado mo phong bang RTL)
+vivado_ip/xilinx_lib/
+# thu vien IP Xilinx da compile va modelsim.ini map chung (compile_xilinx_rtl.do)
+xlib/
+vivado_ip/*/sim/modelsim.ini
+amba/sim/modelsim.ini
+
+# He dieu hanh / editor
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+
+# File build LaTeX
+*.aux
+*.toc
+*.lof
+*.lot
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+report/**/*.log
+work_w128/
+
+# Cache Python, log debug tam
+__pycache__/
+**/sim/dbg_*.log
+# bang hieu nang do cac test he AMBA ghi ra (+AMBA_PERF_CSV)
+amba_perf_*.csv
+# Log compile RTL Xilinx cua cac lan chay AMBA
+amba/sim/compile_xilinx.log
+
+# Ket qua thi nghiem: giu file CSV/tom tat, bo log mo phong
+regression/*.log
+regression/fault_injection/ws/
+regression/perfval/*.log
+regression/perfstats/*.log
+regression/simcost/*.log
+report/latex_luan_van.zip
+report/latex_thesis/
+
+# Bytecode Python va log mo phong tam
+__pycache__/
+*.pyc
+sim_out*.log

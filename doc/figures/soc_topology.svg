@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="336" viewBox="0 0 840 336" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="6" y="6" width="828" height="324" fill="#FFFFFF" stroke="#888888" stroke-width="1"/>
+<rect x="20" y="48" width="60" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="50" y="71.25" text-anchor="middle" font-size="15" fill="#000000">cpu0</text>
+<rect x="20" y="114" width="60" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="50" y="137.25" text-anchor="middle" font-size="15" fill="#000000">cpu1</text>
+<rect x="290" y="48" width="90" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="335" y="71.25" text-anchor="middle" font-size="15" fill="#000000">axi_mem</text>
+<rect x="290" y="114" width="80" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="330" y="137.25" text-anchor="middle" font-size="15" fill="#000000">[axi_br]</text>
+<rect x="576" y="114" width="80" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="616" y="137.25" text-anchor="middle" font-size="15" fill="#000000">[ahb_br]</text>
+<rect x="730" y="48" width="64" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="762" y="71.25" text-anchor="middle" font-size="15" fill="#000000">dma</text>
+<rect x="717" y="256" width="90" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="762" y="279.25" text-anchor="middle" font-size="15" fill="#000000">ahb_mem</text>
+<rect x="575" y="190" width="88" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="619" y="213.25" text-anchor="middle" font-size="15" fill="#000000">[ahb_m01]</text>
+<rect x="303" y="190" width="86" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="346" y="213.25" text-anchor="middle" font-size="15" fill="#000000">[apb_bus]</text>
+<rect x="20" y="190" width="70" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="55" y="213.25" text-anchor="middle" font-size="15" fill="#000000">apb_s0</text>
+<rect x="178" y="256" width="70" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="213" y="279.25" text-anchor="middle" font-size="15" fill="#000000">apb_s1</text>
+<line x1="80" y1="66" x2="108" y2="66" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="80" y1="132" x2="108" y2="132" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="246" y1="66" x2="290" y2="66" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="246" y1="132" x2="290" y2="132" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="370" y1="132" x2="398" y2="132" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="548" y1="132" x2="576" y2="132" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="656" y1="132" x2="700" y2="132" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="762" y1="84" x2="762" y2="107" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="762" y1="233" x2="762" y2="256" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="663" y1="208" x2="700" y2="208" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="538" y1="208" x2="575" y2="208" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="389" y1="208" x2="426" y2="208" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="266" y1="208" x2="303" y2="208" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="90" y1="208" x2="160" y2="208" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="213" y1="233" x2="213" y2="256" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<line x1="144" y1="274" x2="178" y2="274" stroke="#444444" stroke-width="2.2" stroke-linecap="square"/>
+<rect x="108" y="41" width="138" height="116" fill="#3434E0" stroke="#2828B0" stroke-width="1"/>
+<text x="177" y="86.55" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">axi_crossbar</text>
+<text x="177" y="104.25" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">2×2</text>
+<text x="177" y="121.95" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">(Forencich)</text>
+<rect x="398" y="107" width="150" height="50" fill="#3434E0" stroke="#2828B0" stroke-width="1"/>
+<text x="473" y="128.4" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">AXI→AHB</text>
+<text x="473" y="146.1" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">(KasuganoSoraaa)</text>
+<rect x="700" y="107" width="124" height="126" fill="#3434E0" stroke="#2828B0" stroke-width="1"/>
+<text x="762" y="157.55" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">ahb_inter</text>
+<text x="762" y="175.25" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">2×2</text>
+<text x="762" y="192.95" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">(Lattice)</text>
+<rect x="426" y="183" width="112" height="50" fill="#3434E0" stroke="#2828B0" stroke-width="1"/>
+<text x="482" y="204.4" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">AHB→APB</text>
+<text x="482" y="222.1" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">(Roa Logic)</text>
+<rect x="160" y="183" width="106" height="50" fill="#3434E0" stroke="#2828B0" stroke-width="1"/>
+<text x="213" y="204.4" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">apb_mux</text>
+<text x="213" y="222.1" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">(Roa Logic)</text>
+<rect x="20" y="256" width="124" height="36" fill="#D9D9D9" stroke="#666666" stroke-width="1"/>
+<text x="82" y="279.25" text-anchor="middle" font-size="15" fill="#000000">apb_mem_slave</text>
+<text x="16" y="28" text-anchor="start" font-size="15" font-weight="bold">amba_soc_tb</text>
+<text x="268" y="60" text-anchor="middle" font-size="13">M0</text>
+<text x="268" y="126" text-anchor="middle" font-size="13">M1</text>
+<text x="678" y="126" text-anchor="middle" font-size="13">S00</text>
+<text x="769" y="101" text-anchor="start" font-size="13">S01</text>
+<text x="769" y="250" text-anchor="start" font-size="13">M00</text>
+<text x="681" y="202" text-anchor="middle" font-size="13">M01</text>
+<text x="420" y="318" text-anchor="middle" font-size="13.5" font-style="italic">Khối xanh: RTL của bên thứ ba; khối xám: RTL của testbench; khối trắng: cổng của VIP; [ ]: bus trung gian (cổng MONITOR)</text>
+</svg>

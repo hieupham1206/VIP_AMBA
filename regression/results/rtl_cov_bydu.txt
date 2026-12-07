@@ -1,0 +1,621 @@
+Coverage Report Summary Data by DU
+
+Design Unit: work.AHB_APB_BRIDGE
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           48        42         6      87.5
+    Branches                        39        32         7      82.0
+    FEC Condition Terms              4         2         2      50.0
+    FEC Expression Terms            20        14         6      70.0
+    FSMs                                                        60.5
+        States                       4         3         1      75.0
+        Transitions                 13         6         7      46.1
+
+Design Unit: work.AHB_Lite_Slave
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           15        15         0     100.0
+    Branches                        14        14         0     100.0
+    FEC Condition Terms              4         3         1      75.0
+    FEC Expression Terms             0         0         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.APBSlaveI
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           55        52         3      94.5
+    Branches                        38        35         3      92.1
+    FEC Condition Terms             20        12         8      60.0
+    FEC Expression Terms            20         7        13      35.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.APB_PWM
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           28        28         0     100.0
+    Branches                        24        23         1      95.8
+    FEC Condition Terms              3         3         0     100.0
+    FEC Expression Terms             0         0         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.APB_Slave
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           76        56        20      73.6
+    Branches                        56        36        20      64.2
+    FEC Condition Terms             13         3        10      23.0
+    FEC Expression Terms            18         6        12      33.3
+    FSMs                                                        64.1
+        States                       8         6         2      75.0
+        Transitions                 15         8         7      53.3
+
+Design Unit: work.BaudRateGen
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           34        31         3      91.1
+    Branches                        32        27         5      84.3
+    FEC Condition Terms              4         4         0     100.0
+    FEC Expression Terms             4         1         3      25.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.EF_GPIO8_AHBL
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                          161       121        40      75.1
+    Branches                       130        85        45      65.3
+    FEC Condition Terms             10         8         2      80.0
+    FEC Expression Terms            38         5        33      13.1
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.EF_TCC32
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           51        44         7      86.2
+    Branches                        45        29        16      64.4
+    FEC Condition Terms             10         1         9      10.0
+    FEC Expression Terms            18         4        14      22.2
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.EF_TCC32_apb
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           32        29         3      90.6
+    Branches                        44        40         4      90.9
+    FEC Condition Terms             10        10         0     100.0
+    FEC Expression Terms             9         6         3      66.6
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.PWM
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                            6         6         0     100.0
+    Branches                         6         5         1      83.3
+    FEC Condition Terms              6         4         2      66.6
+    FEC Expression Terms             0         0         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.ShiftReg
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           38        24        14      63.1
+    Branches                        39        18        21      46.1
+    FEC Condition Terms              4         2         2      50.0
+    FEC Expression Terms             0         0         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.Slave_select
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           15        15         0     100.0
+    Branches                        10        10         0     100.0
+    FEC Condition Terms              0         0         0     100.0
+    FEC Expression Terms             5         1         4      20.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.addr_fifo
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           41        41         0     100.0
+    Branches                        17        17         0     100.0
+    FEC Condition Terms              6         4         2      66.6
+    FEC Expression Terms             3         0         3       0.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.ahb3lite_apb_bridge
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                          123        96        27      78.0
+    Branches                        69        44        25      63.7
+    FEC Condition Terms             10         0        10       0.0
+    FEC Expression Terms             9         8         1      88.8
+    FSMs                                                        73.4
+        States                       6         5         1      83.3
+        Transitions                 11         7         4      63.6
+
+Design Unit: work.ahb3lite_pkg
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           76         0        76       0.0
+    Branches                        68         0        68       0.0
+    FEC Condition Terms              0         0         0     100.0
+    FEC Expression Terms            12         0        12       0.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.ahb3lite_sram1rw
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                          128        92        36      71.8
+    Branches                        98        62        36      63.2
+    FEC Condition Terms              4         4         0     100.0
+    FEC Expression Terms            32        24         8      75.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.ahb3lite_timer
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           76        63        13      82.8
+    Branches                        56        39        17      69.6
+    FEC Condition Terms             37         6        31      16.2
+    FEC Expression Terms            43         6        37      13.9
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.ahb_controller
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                          292       233        59      79.7
+    Branches                        48        38        10      79.1
+    FEC Condition Terms             24        11        13      45.8
+    FEC Expression Terms            20        11         9      55.0
+    FSMs                                                        76.9
+        States                       5         5         0     100.0
+        Transitions                 13         7         6      53.8
+
+Design Unit: work.apb_gpio
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           76        75         1      98.6
+    Branches                        51        50         1      98.0
+    FEC Condition Terms              2         2         0     100.0
+    FEC Expression Terms            12        12         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.apb_mux
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                            8         8         0     100.0
+    Branches                         0         0         0     100.0
+    FEC Condition Terms              0         0         0     100.0
+    FEC Expression Terms            14         6         8      42.8
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.apb_slave
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           30        30         0     100.0
+    Branches                        22        22         0     100.0
+    FEC Condition Terms              7         4         3      57.1
+    FEC Expression Terms             5         4         1      80.0
+    FSMs                                                        87.5
+        States                       3         3         0     100.0
+        Transitions                  8         6         2      75.0
+
+Design Unit: work.apb_uart16550
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                            2         2         0     100.0
+    Branches                         0         0         0     100.0
+    FEC Condition Terms              0         0         0     100.0
+    FEC Expression Terms             6         4         2      66.6
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.arbiter
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           25        25         0     100.0
+    Branches                         7         7         0     100.0
+    FEC Condition Terms              0         0         0     100.0
+    FEC Expression Terms             0         0         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.axi2fifo
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                          314       256        58      81.5
+    Branches                       141       118        23      83.6
+    FEC Condition Terms            168        69        99      41.0
+    FEC Expression Terms             7         1         6      14.2
+    FSMs                                                        73.6
+        States                       6         6         0     100.0
+        Transitions                 36        17        19      47.2
+
+Design Unit: work.axi_axil_adapter_rd
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           74        74         0     100.0
+    Branches                        11        10         1      90.9
+    FEC Condition Terms              4         3         1      75.0
+    FEC Expression Terms             6         6         0     100.0
+    FSMs                                                       100.0
+        States                       2         2         0     100.0
+        Transitions                  4         4         0     100.0
+
+Design Unit: work.axi_axil_adapter_wr
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           95        95         0     100.0
+    Branches                        16        15         1      93.7
+    FEC Condition Terms              8         5         3      62.5
+    FEC Expression Terms            10         8         2      80.0
+    FSMs                                                        93.7
+        States                       3         3         0     100.0
+        Transitions                  8         7         1      87.5
+
+Design Unit: work.axi_crossbar_addr
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                          103        82        21      79.6
+    Branches                        38        28        10      73.6
+    FEC Condition Terms             43        30        13      69.7
+    FEC Expression Terms            72        70         2      97.2
+    FSMs                                                       100.0
+        States                       2         2         0     100.0
+        Transitions                  4         4         0     100.0
+
+Design Unit: work.axi_crossbar_rd
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           64        62         2      96.8
+    Branches                        15        14         1      93.3
+    FEC Condition Terms              6         5         1      83.3
+    FEC Expression Terms            73        66         7      90.4
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.axi_crossbar_wr
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           87        85         2      97.7
+    Branches                        21        20         1      95.2
+    FEC Condition Terms             11         8         3      72.7
+    FEC Expression Terms            93        66        27      70.9
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.axi_fifo_rd
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           39        39         0     100.0
+    Branches                        22        22         0     100.0
+    FEC Condition Terms              4         4         0     100.0
+    FEC Expression Terms             2         2         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.axi_fifo_wr
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           39        39         0     100.0
+    Branches                        22        22         0     100.0
+    FEC Condition Terms              6         5         1      83.3
+    FEC Expression Terms             4         3         1      75.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.axi_ram
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                          117       117         0     100.0
+    Branches                        41        39         2      95.1
+    FEC Condition Terms             16        14         2      87.5
+    FEC Expression Terms             4         4         0     100.0
+    FSMs                                                       100.0
+        States                       3         3         0     100.0
+        Transitions                  7         7         0     100.0
+
+Design Unit: work.axi_ram_buggy
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           60        60         0     100.0
+    Branches                        37        37         0     100.0
+    FEC Condition Terms             20        15         5      75.0
+    FEC Expression Terms             0         0         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.axi_register_rd
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                          116       116         0     100.0
+    Branches                        38        38         0     100.0
+    FEC Condition Terms              4         4         0     100.0
+    FEC Expression Terms             8         8         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.axi_register_wr
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                          138       138         0     100.0
+    Branches                        52        52         0     100.0
+    FEC Condition Terms              4         4         0     100.0
+    FEC Expression Terms             8         8         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.axil2apb
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           69        69         0     100.0
+    Branches                        42        41         1      97.6
+    FEC Condition Terms             22        20         2      90.9
+    FEC Expression Terms             8         6         2      75.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.axil_ram
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           42        42         0     100.0
+    Branches                        14        14         0     100.0
+    FEC Condition Terms             14        12         2      85.7
+    FEC Expression Terms             4         4         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.data_fifo
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           41        41         0     100.0
+    Branches                        17        17         0     100.0
+    FEC Condition Terms              6         4         2      66.6
+    FEC Expression Terms             3         0         3       0.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.ef_util_gating_cell
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                            1         1         0     100.0
+    Branches                         0         0         0     100.0
+    FEC Condition Terms              0         0         0     100.0
+    FEC Expression Terms             2         2         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.ef_util_ned
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                            3         3         0     100.0
+    Branches                         0         0         0     100.0
+    FEC Condition Terms              0         0         0     100.0
+    FEC Expression Terms             2         0         2       0.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.ef_util_ped
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                            3         3         0     100.0
+    Branches                         0         0         0     100.0
+    FEC Condition Terms              0         0         0     100.0
+    FEC Expression Terms             2         2         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.ef_util_sync
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                            3         3         0     100.0
+    Branches                         0         0         0     100.0
+    FEC Condition Terms              0         0         0     100.0
+    FEC Expression Terms             0         0         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.fifo2axi
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           52        52         0     100.0
+    Branches                         8         8         0     100.0
+    FEC Condition Terms              4         4         0     100.0
+    FEC Expression Terms             9         3         6      33.3
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.id_resp_fifo
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           41        41         0     100.0
+    Branches                        17        17         0     100.0
+    FEC Condition Terms              6         3         3      50.0
+    FEC Expression Terms             3         0         3       0.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.id_send_fifo
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           41        41         0     100.0
+    Branches                        17        17         0     100.0
+    FEC Condition Terms              6         4         2      66.6
+    FEC Expression Terms             3         0         3       0.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.priority_encoder
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                            5         5         0     100.0
+    Branches                         2         2         0     100.0
+    FEC Condition Terms              0         0         0     100.0
+    FEC Expression Terms             0         0         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.rdata_fifo
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           41        41         0     100.0
+    Branches                        17        17         0     100.0
+    FEC Condition Terms              6         3         3      50.0
+    FEC Expression Terms             3         0         3       0.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.resp_fifo
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           41        41         0     100.0
+    Branches                        17        17         0     100.0
+    FEC Condition Terms              6         3         3      50.0
+    FEC Expression Terms             3         0         3       0.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.rl_ram_1r1w
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                            7         7         0     100.0
+    Branches                         7         6         1      85.7
+    FEC Condition Terms              0         0         0     100.0
+    FEC Expression Terms             0         0         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.size_fifo
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           41        41         0     100.0
+    Branches                        17        17         0     100.0
+    FEC Condition Terms              6         4         2      66.6
+    FEC Expression Terms             3         0         3       0.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.skidbuffer
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           13        13         0     100.0
+    Branches                         8         8         0     100.0
+    FEC Condition Terms              4         3         1      75.0
+    FEC Expression Terms             3         3         0     100.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.uart16550_fifo
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           51        46         5      90.1
+    Branches                        42        41         1      97.6
+    FEC Condition Terms              2         2         0     100.0
+    FEC Expression Terms            27         5        22      18.5
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.uart16550_regs
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           95        92         3      96.8
+    Branches                        60        53         7      88.3
+    FEC Condition Terms             34        18        16      52.9
+    FEC Expression Terms            87        16        71      18.3
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+Design Unit: work.uart16550_rx
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           62        35        27      56.4
+    Branches                        61        29        32      47.5
+    FEC Condition Terms             12         3         9      25.0
+    FEC Expression Terms             6         6         0     100.0
+    FSMs                                                        65.0
+        States                       5         4         1      80.0
+        Transitions                 10         5         5      50.0
+
+Design Unit: work.uart16550_tx
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           45        33        12      73.3
+    Branches                        43        22        21      51.1
+    FEC Condition Terms             23        16         7      69.5
+    FEC Expression Terms            20         1        19       5.0
+    FSMs                                                        66.0
+        States                       4         3         1      75.0
+        Transitions                  7         4         3      57.1
+
+Design Unit: work.write_fifo
+    Enabled Coverage            Active      Hits    Misses % Covered
+    ----------------            ------      ----    ------ ---------
+    Stmts                           26        26         0     100.0
+    Branches                        17        17         0     100.0
+    FEC Condition Terms              6         4         2      66.6
+    FEC Expression Terms             5         2         3      40.0
+    FSMs                                                       100.0
+        States                       0         0         0     100.0
+        Transitions                  0         0         0     100.0
+
+
+Total Coverage By Design Unit (filtered view): 69.8%
+

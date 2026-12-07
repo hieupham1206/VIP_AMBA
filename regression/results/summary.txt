@@ -1,0 +1,10 @@
+﻿vip_apb      tests= 23  pass= 23  fail=  0
+vip_ahb      tests= 34  pass= 34  fail=  0
+vip_ahb_w128 tests=  5  pass=  5  fail=  0
+vip_axi      tests= 48  pass= 48  fail=  0
+vip_axi_w128 tests= 10  pass= 10  fail=  0
+vip_amba     tests= 28  pass= 28  fail=  0
+rtl_demo     tests=131  pass=131  fail=  0
+lattice_ip   tests= 32  pass= 32  fail=  0
+vivado_ip    tests= 53  pass= 53  fail=  0
+TOTAL        tests=364  pass=364  fail=  0
